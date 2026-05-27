@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dino Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Auth Modal -->
+  <div id="auth-modal">
+    <div class="auth-box">
+      <h2>Dino Game</h2>
+      <form id="auth-form">
+        <input id="auth-email" type="email" placeholder="Email" required />
+        <input id="auth-password" type="password" placeholder="Password" minlength="6" required />
+        <p id="auth-error"></p>
+        <button id="auth-submit" type="submit">Log In</button>
+      </form>
+      <button id="auth-toggle" class="link-btn">Need an account? Sign up</button>
+    </div>
+  </div>
+
+  <!-- Game -->
+  <div id="game-wrapper">
+    <div id="game-container">
+      <canvas id="game-canvas"></canvas>
+
+      <div id="ui-overlay">
+        <div id="hud">
+          <span id="highscore-display"></span>
+          <span id="score-display">00000</span>
+          <button id="logout-btn" class="link-btn">logout</button>
+        </div>
+
+        <div id="message-panel" style="display:none">
+          <p id="message-text"></p>
+          <div id="leaderboard-section" style="display:none">
+            <h3>Leaderboard</h3>
+            <ol id="leaderboard-list"></ol>
+          </div>
+          <button id="restart-btn">Restart</button>
+          <p class="hint">Space / ↑ / tap</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
